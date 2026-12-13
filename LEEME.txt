@@ -1,0 +1,14 @@
+THE CORNER POOL LEAGUE — PAQUETE PARA RAILWAY
+
+Archivos:
+- bot_torneo.py: bot adaptado para Railway.
+- requirements.txt: dependencia discord.py.
+- railway.toml: comando de inicio y reinicio ante fallos.
+- torneo.db: base de datos inicial que compartiste (está vacía).
+
+IMPORTANTE:
+1. En Railway configura las variables DISCORD_BOT_TOKEN y DISCORD_GUILD_ID.
+2. Adjunta un Volume al servicio con Mount Path /data.
+3. No subas ni compartas el token en GitHub.
+4. No ejecutes dos instancias del bot al mismo tiempo.
+5. No borres ni limpies el Volume: allí se guardarán las inscripciones y resultados.
